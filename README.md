@@ -9,18 +9,18 @@ Movie List adalah aplikasi yang menampilkan list dari acara Serial TV yang datan
 Pada aplikasi ini terdapat dua role, yaitu Pengguna (User) dan Admin. Berikut ini adalah fitur untuk setiap role:
 
 ### A. Pengguna (User)
-        - Registrasi
-        - Login
-        - Melihat Pengumuman
-        - Melihat List Serial TV
-        - Logout
+- Registrasi
+- Login
+- Melihat Pengumuman
+- Melihat List Serial TV
+- Logout
 
 ### B. Admin
-        - Login
-        - Menghapus akun Pengguna (User)
-        - Membuat Pengumuman
-        - Menghapus Pengumuman
-        - Logout
+- Login
+- Menghapus akun Pengguna (User)
+- Membuat Pengumuman
+- Menghapus Pengumuman
+- Logout
         
 # Instalasi
 Install terlebih dahulu dalam bentuk Zip atau dapat menggunakan git clone
@@ -36,18 +36,18 @@ Movie List is an application that displays a list of TV series, with data retrie
 This application has two roles: User and Admin. Below are the features for each role:
 
 ### A. User
-        - Register
-        - Login
-        - View Announcements
-        - View TV Series List
-        - Logout
+- Register
+- Login
+- View Announcements
+- View TV Series List
+- Logout
 
 ### B. Admin
-        - Login
-        - Delete User Accounts
-        - Create Announcements
-        - Delete Announcements
-        - Logout
+- Login
+- Delete User Accounts
+- Create Announcements
+- Delete Announcements
+- Logout
 
 # Installation
 
