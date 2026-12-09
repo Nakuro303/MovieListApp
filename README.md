@@ -1,43 +1,5 @@
 # Movie List App (Android Studio & XAMPP)
 
-[Indonesia (ID)](#indonesia-id) | [English (ENG)](#english-eng)
-
-## Indonesia (ID)
-
-Movie List adalah aplikasi yang menampilkan list dari acara Serial TV yang datanya diambil dari API TVmaze (https://api.tvmaze.com/shows).
-
-Pada aplikasi ini terdapat dua role, yaitu Pengguna (User) dan Admin. Berikut ini adalah fitur untuk setiap role:
-
-### A. Pengguna (User)
-- Registrasi
-- Login
-- Melihat Pengumuman
-- Melihat List Serial TV
-- Logout
-
-### B. Admin
-- Login
-- Menghapus akun Pengguna (User)
-- Membuat Pengumuman
-- Menghapus Pengumuman
-- Logout
-        
-## Instalasi
-
-1. Unduh proyek dalam bentuk ZIP, atau gunakan `git clone`:
-
-   ```bash
-   git clone https://github.com/Nakuro303/MovieListApp.git
-   ```
-
-2. Buka folder `API` pada proyek MovieListApp, lalu salin folder `api-movielist` ke `htdocs` (XAMPP).
-3. Buka folder `Database`, lalu impor file `movielistapp.sql` ke phpMyAdmin.
-4. Buka folder `MovieListApp` pada Android Studio.
-5. Tunggu proses sinkronisasi (Gradle sync) selesai, lalu jalankan aplikasinya.
-
----
-## English (ENG)
-
 Movie List is an application that displays a list of TV series, with data retrieved from the TVmaze API (https://api.tvmaze.com/shows).
 
 This application has two roles: User and Admin. Below are the features for each role:
