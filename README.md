@@ -35,10 +35,6 @@ Pada aplikasi ini terdapat dua role, yaitu Pengguna (User) dan Admin. Berikut in
 4. Buka folder `MovieListApp` pada Android Studio.
 5. Tunggu proses sinkronisasi (Gradle sync) selesai, lalu jalankan aplikasinya.
 
-
-
-
-
 ## English (ENG)
 
 Movie List is an application that displays a list of TV series, with data retrieved from the TVmaze API (https://api.tvmaze.com/shows).
